@@ -2,6 +2,10 @@
 
 Asynchronous REST API built with **FastAPI** and **PostgreSQL** for managing customers and their favorite product lists, integrating with [FakeStoreAPI](https://fakestoreapi.com/) with in-memory TTL caching and JWT authentication.
 
+<p align="center">
+  <img src="docs/architecture.gif" alt="clientsAPI async request flow: JWT auth, PostgreSQL lookup, and 1-hour TTLCache HIT/MISS with FakeStoreAPI" width="860" />
+</p>
+
 ## Tech Stack
 
 - **API & HTTP:** FastAPI, Uvicorn, HTTPX
